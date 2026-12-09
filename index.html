@@ -638,6 +638,71 @@ add("Правописание","la ___ (plimbare)","plimbare");
  ["Ce ne face să ___ «noi»? (a fi, noi, конъюнктив)","fim"]
 ].forEach(([q,a])=> add("Лексика: аудирование (identitate)", q, a, "vă = возвратный клитик для voi/dumneavoastră (не будущее); v-ați = vă + ați; seamănă (ă, ă); obiceiurile (ei); amintirile; să fim"));
 
+/* Аудирование identitate: диктовка и пересказ */
+[
+ ["личность (с артиклем)","personalitatea"],["идентичность (с артиклем)","identitatea"],["идентичность (без артикля)","identitate"],
+ ["разница, различие (с артиклем)","diferența"],["путешествие","călătorie"],["на самом деле, по-настоящему","cu adevărat"],
+ ["философы (с артиклем)","filosofii"],["думать о (a se gândi la), инфинитив","a se gândi la"],["замечать, наблюдать (инфинитив)","a observa"],
+ ["понимать (инфинитив)","a înțelege"],["идея (с артиклем)","ideea"],["идеи (род. п., с артиклем)","ideii"],
+ ["Кто я? Cine ___ eu?","sunt"],["Вчера вы проснулись (перфект, voi)","v-ați trezit"],["Вчера вы легли спать (перфект, voi)","v-ați culcat"],
+ ["Este omul ___? (тот же самый, м. р.)","același"]
+].forEach(([q,a])=> add("Аудирование: identitate (диктовка)", q, a, "артикль в конце слова: identitatea, diferența, eul, camera — не теряй -a / -l; v-ați trezit (не «vă trezit»); personalitate, identitate; încerca одним словом"));
+
+/* Клитики + перфект: сокращения */
+[
+ ["Ieri eu ___ trezit. (a se trezi, перфект)","m-am"],["Ieri tu ___ trezit.","te-ai"],["Ieri ea ___ trezit.","s-a"],
+ ["Ieri noi ___ trezit.","ne-am"],["Ieri voi ___ trezit.","v-ați"],["Ieri ei ___ trezit.","s-au"],
+ ["Eu ___ dat o carte. (ему, перфект)","i-am"],["Ea ___ dat un cadou. (мне, перфект)","mi-a"],
+ ["Eu ___ spus adevărul. (вам, перфект)","v-am"],["Ei ___ scris o scrisoare. (нам, перфект)","ne-au"],
+ ["Tu ___ dat banii. (им, перфект)","le-ai"],["Eu ___ spus. (тебе, перфект)","ți-am"],
+ ["Eu ___ văzut. (его, перфект: îl + am)","l-am"],["Ei ___ ajutat. (его, перфект: îl + au)","l-au"]
+].forEach(([q,a])=> add("Клитики в перфекте (m-am, mi-a, l-am)", q, a, "клитик + am/ai/a/am/ați/au сливаются: m-am, ți-am, i-am, ne-am, v-am, le-am; винительный: îl + am → l-am; l- = «его», le-/ne- = дательный «им/нам»"));
+
+/* Будущее o să: закрепление */
+[
+ ["Mâine eu o să ___. (a lucra)","lucrez"],["Mâine tu o să ___. (a lucra)","lucrezi"],["Mâine el o să ___. (a lucra)","lucreze"],
+ ["Mâine noi o să ___. (a lucra)","lucrăm"],["Mâine voi o să ___. (a lucra)","lucrați"],["Mâine ei o să ___. (a lucra)","lucreze"],
+ ["Mâine ea o să ___ la magazin. (a merge)","meargă"],["Ei o să ___ românește. (a vorbi)","vorbească"],
+ ["El o să ___ produse. (a cumpăra)","cumpere"],["Eu o să ___ limba română. (a învăța)","învăț"],
+ ["lucrează → să (el)","lucreze"],["vorbește → să (el)","vorbească"],["cumpără → să (el)","cumpere"],["merge → să (el)","meargă"]
+].forEach(([q,a])=> add("Будущее o să: закрепление", q, a, "o să + конъюнктив: el/ei: -ează → -eze, -ește → -ească, -ă → -e, -e → -ă; eu/tu/noi/voi как в настоящем (lucrez, lucrezi, lucrăm, lucrați)"));
+
+/* Порядковые: primul, a treia */
+[
+ ["___ exerciții au fost ușoare. (primul, мн. ж.)","Primele"],["___ ani de școală sunt frumoși. (primul, мн. м.)","Primii"],
+ ["Bucuria ___ ani de școală. (primul, родит. мн. м.)","primilor"],["Cerința ___ exerciții a fost ușoară. (primul, родит. мн. ж.)","primelor"],
+ ["Casa ___ copil este mare. (primul, родит. ед. м.)","primului"],["Cartea ___ fete este nouă. (primul, родит. ед. ж.)","primei"],
+ ["третья (ж.р.), a ___","treia"],["второй (м.р.), al ___","doilea"],["вторая (ж.р.), a ___","doua"],["десятый (м.р.), al ___","zecelea"],
+ ["четвёртая (ж.р.), a ___","patra"],["пятая (ж.р.), a ___","cincea"],["Вопрос «какой по счёту?» (м.р.)","Al câtelea?"]
+].forEach(([q,a])=> add("Порядковые: primul, a treia", q, a, "primul/prima/primii/primele; род. -ului/-ei/-ilor/-elor; м.р.: al + число + -lea, ж.р.: a + число + -a (a treia, a doua, a patra)"));
+
+/* Условное perfect */
+[
+ ["Eu ___ trecut. (aș fi / ar fi)","aș fi"],["Tu ___ găsit. (nu)","nu ai fi"],["Noi ___ rezervat.","am fi"],
+ ["Voi ___ rămas.","ați fi"],["Ele ___ dus.","ar fi"],["El ___ regretat.","ar fi"],
+ ["я бы знала (a ști)","aș fi știut"],["Dacă nu ___ venit, ați fi rămas acasă. (voi)","ați fi"],
+ ["вы бы пришли, если бы (a veni)","ați fi venit"],["мы бы узнали (a afla)","am fi aflat"]
+].forEach(([q,a])=> add("Условное perfect: aș fi + причастие", q, a, "aș/ai/ar/am/ați/ar + fi + причастие (не меняется); отрицание перед формой: nu ai fi găsit"));
+
+/* Работа над ошибками 09.12 */
+[
+ ["Dacă ___ avut timp, aș fi mers la mare. (eu)","aș fi"],["Dacă nu ___ plouat, ei ar fi venit.","ar fi"],
+ ["Noi ___ mâncat mai mult. (aș fi/am fi...)","am fi"],["a rămâne → причастие","rămas"],
+ ["Voi ___ rămas acasă, dacă nu ați fi venit.","ați fi"],["Eu ___ răbdătoare. (a fi)","sunt"],
+ ["O înșelătorie nu este ___. (bun, ж.р.)","bună"],["Ea ___ la al cincilea etaj. (a locui)","locuiește"],
+ ["a ploua → причастие","plouat"],["a mânca → причастие","mâncat"]
+].forEach(([q,a])=> add("Работа над ошибками (09.12)", q, a, "условное perfect: в обеих частях aș/ai/ar/am/ați/ar + fi + причастие (dacă aș fi avut, aș fi mers); eu sunt, el/ea este; ea locuiește, eu locuiesc"));
+
+/* Упорные слова (09.12 письмо) */
+[
+ ["обман, мистификация","înșelătorie"],["цветок (с артиклем)","floarea"],["соседняя комната","camera alăturată"],
+ ["школа (куда? la ___)","școală"],["изображение","imagine"],["вся информация (toată + слово)","toată informația"],
+ ["блины (с артиклем, подлежащее)","Clătitele"],["вкусные (о клятитах, мн.ч.)","gustoase"],["я иду (невозвратный)","merg"],
+ ["терпеливая (ж.р.)","răbdătoare"],["я (есть) — forma корректная","eu sunt"],["ты (есть)","tu ești"],["он/она (есть)","el/ea este"],
+ ["оставлять, позволять (eu)","las"],["a lăsa: tu","lași"],["a lăsa: el/ea","lasă"],["a lăsa: noi","lăsăm"],
+ ["загружается (о письме, el/ea; a se încărca)","se încarcă"],["пробовать (el/ea; a încerca)","încearcă"],["mulți ___ (om, мн.ч.)","oameni"]
+].forEach(([q,a])=> add("Упорные слова (09.12)", q, a, "запомни целиком: eu sunt, tu ești, el/ea este; a lăsa спрягается как обычный -a глагол (las, lași, lasă), не на -esc; не путай a se încărca (загружаться) и a încerca (пробовать)"));
+
 /* ---------- Состояние ---------- */
 const INTERVALS = [0,1,3,7,14,30];   // дни для коробок 0..5
 const NEW_PER_DAY = 20;   // новых карточек в день; кнопка «Ещё 10 новых» добавляет сверху
