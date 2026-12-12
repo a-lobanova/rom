@@ -703,6 +703,44 @@ add("Правописание","la ___ (plimbare)","plimbare");
  ["загружается (о письме, el/ea; a se încărca)","se încarcă"],["пробовать (el/ea; a încerca)","încearcă"],["mulți ___ (om, мн.ч.)","oameni"]
 ].forEach(([q,a])=> add("Упорные слова (09.12)", q, a, "запомни целиком: eu sunt, tu ești, el/ea este; a lăsa спрягается как обычный -a глагол (las, lași, lasă), не на -esc; не путай a se încărca (загружаться) и a încerca (пробовать)"));
 
+/* Давнопрошедшее: mai-mult-ca-perfectul */
+[
+ ["a pleca (eu)","plecasem"],["a pleca (tu)","plecaseși"],["a pleca (noi)","plecaserăm"],["a pleca (voi)","plecaserăți"],
+ ["a vedea (eu)","văzusem"],["a vedea (tu)","văzuseși"],["a vedea (noi)","văzuserăm"],
+ ["a fi (eu)","fusesem"],["a avea (eu)","avusesem"],["a pune (eu)","pusesem"],
+ ["a scrie (eu)","scrisesem"],["a umple (el/ea)","umpluse"],["a vorbi (tu)","vorbiseși"],["a sublinia (ei/ele)","subliniaseră"],
+ ["Tu (a chema) ___ un taxi, când (a vedea) am văzut că este târziu.","chemaseși"],
+ ["Ea (a fi) ___ la medic, când a simțit că face febră.","fusese"],
+ ["Eu (a locui) ___ în Constanța, înainte de a mă muta la București.","locuisem"],
+ ["El (a afla) ___ rezultatele, înainte de a intra în operație.","aflase"],
+ ["Правило окончаний после -se-/-sese-","-m, -și, -, -răm, -răți, -ră"]
+].forEach(([q,a])=> add("Давнопрошедшее (mai-mult-ca-perfectul)", q, a, "причастие (без финальной t/s) + -se- (для -t) или -sese- (для -s) + m/-și/-/-răm/-răți/-ră; неправильные: fusesem, avusesem, pusesem"));
+
+/* Неопределённые местоимения */
+[
+ ["кто-то","cineva"],["что-то","ceva"],["кто угодно","oricine"],["что угодно","orice"],["любой (из группы)","oricare"],
+ ["каждый","fiecare"],["другой (м.р.)","altul"],["другая (ж.р.)","alta"],["один из (м.р.)","unul"],["некоторые (ж.р.)","unele"],
+ ["El nu poate mânca ___. (любое)","orice"],["Noi îi cunoaștem pe ___ dintre colegi. (некоторых)","unii"],
+ ["___ știe, răspunde repede. (каждый)","Fiecare"],["___ studente i s-a oferit o floare. (каждой, Д.п.)","Fiecărei"],
+ ["A primit pachetul ___, în loc să îl primească pe al ei. (чей-то чужой)","altcuiva"],
+ ["Nu are încredere în ___. (никого конкретного/кого угодно)","oricine"],
+ ["___ asistentă l-a consultat. (другая, ж.р.)","Altă"],["___ dietă a ținut, nu a reușit. (любую)","Orice"],
+ ["A discutat cu ___ să o conducă. (с кем-то, твор./предл.)","cineva"]
+].forEach(([q,a])=> add("Неопределённые местоимения", q, a, "cineva/ceva (кто-то/что-то), oricine/orice/oricare (любой), fiecare (каждый), altul/alta/alții/altele (другой), unul/una/unii/unele (один из)"));
+
+/* Мини-тест A1 (12.12) */
+[
+ ["prieten + артикль (ед.ч.)","prietenul"],["carte, мн.ч.","cărți"],["a merge, perfect (eu)","am mers"],
+ ["Vino! (ты, утверд.)","Vino!"],["Nu veni! (ты, отриц.)","Nu veni!"],["a cumpăra, să (el)","cumpere"],
+ ["книгу вижу (её, accusative, ж.р.)","o văd"],["мы моемся (a se spăla)","ne spălăm"],
+ ["завтра я поработаю (o să)","o să lucrez"],["мой друг (meu, м.р.)","prietenul meu"],
+ ["дом матери (родит.)","casa mamei"],["выше чем (mai + прил. + decât)","mai înalt decât"],
+ ["я работала (имперфект, eu)","lucram"],["я дала ему книгу (îi + a da, перфект)","i-am dat"],
+ ["мы помылись (возвратный перфект, noi)","ne-am spălat"],["этот (acest-, м.р. мн.ч.)","acești"],
+ ["все (toți + артикль)","toți oamenii"],["чья эта книга? (al/a cui)","a cui"],
+ ["я бы пошла (условное, eu)","aș merge"],["я бы ушла, если бы знала (perfect, eu)","aș fi plecat, dacă aș fi știut"]
+].forEach(([q,a])=> add("Мини-тест A1 (12.12)", q, a, "смешанный тест по темам 14.11–12.12: артикль, перфект, императив, конъюнктив, клитики, возвратные, o să, притяжательные, родительный, сравнение, имперфект, дательные клитики, условное"));
+
 /* ---------- Состояние ---------- */
 const INTERVALS = [0,1,3,7,14,30];   // дни для коробок 0..5
 const NEW_PER_DAY = 20;   // новых карточек в день; кнопка «Ещё 10 новых» добавляет сверху
