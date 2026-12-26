@@ -737,13 +737,87 @@ add("Правописание","la ___ (plimbare)","plimbare");
  ["дом матери (родит.)","casa mamei"],["выше чем (mai + прил. + decât)","mai înalt decât"],
  ["я работала (имперфект, eu)","lucram"],["я дала ему книгу (îi + a da, перфект)","i-am dat"],
  ["мы помылись (возвратный перфект, noi)","ne-am spălat"],["этот (acest-, м.р. мн.ч.)","acești"],
- ["все (toți + артикль)","toți oamenii"],["чья эта книга? (al/a cui)","a cui"],
+ ["все люди (toți + oamenii)","toți oamenii"],["чья эта книга? (al/a cui)","a cui"],
  ["я бы пошла (условное, eu)","aș merge"],["я бы ушла, если бы знала (perfect, eu)","aș fi plecat, dacă aș fi știut"]
 ].forEach(([q,a])=> add("Мини-тест A1 (12.12)", q, a, "смешанный тест по темам 14.11–12.12: артикль, перфект, императив, конъюнктив, клитики, возвратные, o să, притяжательные, родительный, сравнение, имперфект, дательные клитики, условное"));
 
+/* Глагол a ști и исключения */
+[
+ ["a ști (eu)","știu"],["a ști (tu)","știi"],["a ști (el/ea)","știe"],["a ști (noi)","știm"],["a ști (voi)","știți"],["a ști (ei/ele)","știu"],
+ ["a da (eu)","dau"],["a sta (eu)","stau"],["a lua (eu)","iau"],["a bea (eu)","beau"],["a mânca (eu)","mănânc"]
+].forEach(([q,a])=> add("Глагол a ști и исключения", q, a, "a ști: știu, știi, știe, știm, știți, știu; другие исключения в eu: dau, stau, iau, beau, mănânc"));
+
+/* Первое спряжение -a: с -ez и без */
+[
+ ["a lucra (eu)","lucrez"],["a desena (eu)","desenez"],["a studia (eu)","studiez"],["a dansa (eu)","dansez"],
+ ["a desena (el/ea)","desenează"],["a studia (noi)","studiem"],["a dansa (voi)","dansați"],
+ ["a cumpăra (eu)","cumpăr"],["a întreba (eu)","întreb"],["a aștepta (eu)","aștept"],["a căuta (eu)","caut"],
+ ["a ajuta (eu)","ajut"],["a saluta (eu)","salut"],["a asculta (eu)","ascult"],["a schimba (eu)","schimb"],
+ ["a cumpăra (el/ea)","cumpără"],["a întreba (tu)","întrebi"],["a aștepta (noi)","așteptăm"],["a căuta (voi)","căutați"],
+ ["a ajuta (ei/ele)","ajută"],["a schimba (tu)","schimbi"]
+].forEach(([q,a])=> add("Первое спряжение: -ez и без -ez", q, a, "с -ez: lucra→lucrez, desena→desenez, studia→studiez, dansa→dansez (el/ea: lucrează, studiază); без -ez: cumpăra→cumpăr, întreba→întreb, aștepta→aștept, căuta→caut, ajuta→ajut, saluta→salut, asculta→ascult, schimba→schimb"));
+
+/* Числительные, даты, время */
+[
+ ["22 (м.р.)","douăzeci și doi"],["35","treizeci și cinci"],["100","o sută"],["2026","două mii douăzeci și șase"],
+ ["2 (ж.р.) + fete","două fete"],["20 + cărți (с de)","douăzeci de cărți"],["35 + lei (с de)","treizeci și cinci de lei"],
+ ["1-е число месяца (не unu!)","întâi"],["декабрь","decembrie"],["Который час? (вопрос)","Cât e ceasul?"],
+ ["15:00 словами","ora trei"],["половина (на часах)","jumătate"],["без четверти","fără un sfert"],
+ ["понедельник","luni"],["четверг","joi"],["суббота","sâmbătă"],["воскресенье","duminică"]
+].forEach(([q,a])=> add("Числительные, даты, время", q, a, "1/2 меняются по роду (un/o, doi/două); с 20 и дальше перед существительным добавляется de (douăzeci de ani); 1-е число месяца — întâi, а не unu"));
+
+/* Неправильное мн. число (из устной практики) */
+[
+ ["лев/деньги, мн.ч. (leu)","lei"],["мак, мн.ч. (mac)","maci"],["шаг, мн.ч. (pas)","pași"],
+ ["нож, мн.ч. (cuțit)","cuțite"],["камень, мн.ч. (piatră)","pietre"],["змея, мн.ч. (șarpe)","șerpi"]
+].forEach(([q,a])=> add("Неправильное мн. число (устная практика)", q, a, "неправильные формы, запомнить отдельно: leu→lei, mac→maci, pas→pași, cuțit→cuțite, piatră→pietre, șarpe→șerpi"));
+
+/* Указательные-местоимения: acesta/aceasta + родительный acestuia */
+[
+ ["этот (сам по себе, м.р.)","acesta"],["эта (сама по себе, ж.р.)","aceasta"],["эти (м.р. мн.)","aceștia"],["эти (ж.р. мн.)","acestea"],
+ ["его/этого (родит., м.р. ед.)","acestuia"],["её/этой (родит., ж.р. ед.)","acesteia"],["их/этих (родит., мн.ч., любой род)","acestora"],
+ ["стоимость этого (м.р.): valoarea ___","acestuia"],["книга этой: cartea ___","acesteia"]
+].forEach(([q,a])=> add("Указательные-местоимения: acesta, acestuia", q, a, "acest/această/acești/aceste перед существительным (acest băiat); acesta/aceasta/aceștia/acestea сами по себе; родительный: acestuia (м.р.), acesteia (ж.р.), acestora (мн.ч.) — «его/её/их» про указанный предмет"));
+
+/* Указательные дальнего: acel/acela */
+[
+ ["тот (перед сущ., м.р. ед.)","acel"],["та (перед сущ., ж.р. ед.)","acea"],["те (перед сущ., м.р. мн.)","acei"],["те (перед сущ., ж.р. мн.)","acele"],
+ ["тот (сам по себе, м.р.)","acela"],["та (сама по себе, ж.р.)","aceea"],["те (сами по себе, м.р. мн.)","aceia"],["те (сами по себе, ж.р. мн.)","acelea"],
+ ["того (родит., м.р.)","aceluia"],["той (родит., ж.р.)","aceleia"],["тех (родит., мн.ч.)","acelora"],
+ ["___ băiat este înalt. (тот, перед сущ.)","Acel"],["___ casă este mare. (та, перед сущ.)","Acea"],
+ ["valoarea ___. (того, м.р.)","aceluia"],["Acesta este bun, dar ___ este mai bun. (тот сам по себе)","acela"]
+].forEach(([q,a])=> add("Указательные дальнего: acel, acela", q, a, "перед сущ.: acel/acea/acei/acele; сами по себе: acela/aceea/aceia/acelea; родит.: aceluia/aceleia/acelora — зеркально acest-/acesta, только про «то», не «это»"));
+
+/* Отрицание: nimeni, nimic, niciun */
+[
+ ["никто (сам по себе)","nimeni"],["никому (дательный, сам по себе)","nimănui"],["ничто (сам по себе)","nimic"],
+ ["ни один (перед сущ., м.р.)","niciun"],["ни одна (перед сущ., ж.р.)","nicio"],
+ ["ни одному (перед сущ., дательный, м.р.)","niciunui"],["ни одной (перед сущ., дательный, ж.р.)","niciunei"],
+ ["ни один из (сам по себе, м.р.)","niciunul"],["ни одна из (сама по себе, ж.р.)","niciuna"],
+ ["никогда","niciodată"],["нигде","nicăieri"],["никак","nicicum"],
+ ["Astăzi nu a întrebat ___ prieten de tine. (перед сущ.)","niciun"],
+ ["Temele nu plac ___. (сам по себе, дательный)","nimănui"],
+ ["Nu a rezolvat corect ___ exercițiu. (перед сущ., exercițiu = средний род, ед.ч. как м.р.)","niciun"],
+ ["Nu a oferit ___ coleg detalii. (перед сущ., дательный)","niciunui"],
+ ["Nu a povestit ___ ce s-a întâmplat. (сам по себе, дательный)","nimănui"],
+ ["Nu a primit ___ ban. (перед сущ.)","niciun"],
+ ["Niciunui coleg nu ___ adus nicio amintire. (клитик + a, слитно)","i-a"],
+ ["a se întâmpla, перфект (el/ea; se+a → ?)","s-a întâmplat"]
+].forEach(([q,a])=> add("Отрицание: nimeni, nimic, niciun", q, a, "перед существительным — прилагательное (niciun/nicio/niciunui/niciunei); само по себе — местоимение (nimeni/nimănui/nimic/niciunul/niciuna); nu перед глаголом остаётся всегда (двойное отрицание)"));
+
+/* Словообразование и антонимы (экзамен, раунд 1) */
+[
+ ["манеры → воспитанный","manierat"],["воспитание → образованный","educat"],["ответственность → ответственный","responsabil"],
+ ["гостеприимство → гостеприимный","ospitalier"],["любезность → любезный","amabil"],["терпение → терпеливый","răbdător"],
+ ["мир → антоним (война)","război"],["здоровье → антоним (болезнь)","boală"],["счастье → антоним (грусть)","tristețe"],
+ ["ясный → антоним (пасмурный)","înnorat"],["сладость → антоним (горечь)","amărăciune"],
+ ["холодильник","frigider"],["полезный (м.р./ср.р.)","util"],["использованный (не путать с полезным!)","utilizat"],
+ ["тяжёлый/трудный (ж.р., согласуется с profesia)","grea"],["уверенная (ж.р., eu sunt ___)","sigură"],["я уверена, что (sunt sigură ___)","că"]
+].forEach(([q,a])=> add("Словообразование и антонимы (экзамен)", q, a, "прилагательные из качеств часто на -at (educat), -abil (responsabil), -tor (răbdător), -ier (ospitalier); util (полезный) ≠ utilizat (использованный); frigider, не frigitor"));
+
 /* ---------- Состояние ---------- */
 const INTERVALS = [0,1,3,7,14,30];   // дни для коробок 0..5
-const NEW_PER_DAY = 20;   // новых карточек в день; кнопка «Ещё 10 новых» добавляет сверху
+const NEW_PER_DAY = 10;   // новых карточек в день (снижено 24.12, очередь не успевала); кнопка «Ещё 10 новых» добавляет сверху
 const KEY = "ro-srs-v1";
 let state = {cards:{}, newToday:{day:"",n:0}};
 
@@ -891,7 +965,8 @@ function showHome(){
   const dueAll = CARDS.filter(c=>{const i=info(c); return i.box>0 && i.due<=today;}).length;
   const weakN = weakCards().length;
   let h = `<div class="card"><div class="secname">Задание на сегодня</div><small>к повторению ${dueAll} · новых ещё можно взять сегодня ${newLeft()} (новые берутся из разных тем)</small><div class="row"><button id="all">Начать</button><button class="alt" id="more">Ещё 10 новых</button></div></div>
-  <div class="card"><div class="secname">Слабые места</div><small>карточки, где ошибок много: ${weakN}. Это тренировка, сроки не меняются</small><div class="row"><button class="alt" id="weak">Повторить слабые</button></div></div>`;
+  <div class="card"><div class="secname">Слабые места</div><small>карточки, где ошибок много: ${weakN}. Это тренировка, сроки не меняются</small><div class="row"><button class="alt" id="weak">Повторить слабые</button></div></div>
+  <div class="card"><div class="secname">Журнал ошибок</div><small>что ты написала vs правильный ответ, последние записи — для спорных вопросов</small><div class="row"><button class="alt" id="errlog">Показать</button></div></div>`;
   secs.forEach((s,i)=>{
     const st = secStats(s);
     h += `<div class="card"><div class="secname">${esc(s)}</div>
@@ -910,6 +985,14 @@ function showHome(){
   document.querySelectorAll("button[data-m]").forEach(b=>{
     b.onclick = ()=>start(secs[+b.dataset.i], b.dataset.m==="p");
   });
+  $("errlog").onclick = ()=>{
+    const log = (state.errLog||[]).slice(-30).reverse();
+    const out = $("out");
+    if(!log.length){ out.hidden=false; out.value = "Пока нет записей (журнал пишется с 24.12)"; out.focus(); out.select(); return; }
+    const s = log.map(e=>`[${e.t}] ${e.q}\n  твой ответ: ${e.her}\n  правильный: ${e.a}`).join("\n\n");
+    out.hidden = false; out.value = s; out.focus(); out.select();
+    try{ navigator.clipboard.writeText(s).then(()=>{ $("errlog").textContent = "Скопировано ✓"; }).catch(()=>{}); }catch(e){}
+  };
 }
 function start(sec, practice){
   weakMode = false; practiceMode = practice; curSec = sec; retry = []; notice = "";
@@ -964,6 +1047,11 @@ function check(){
 function reveal(ok, note){
   if(!inRetry){ if(practiceMode) record(cur, ok); else grade(cur, ok); if(!ok) retry.push(cur); }   // ошибка → повтор в конце сессии
   else if(!ok) retry.push(cur);
+  if(!ok){
+    if(!Array.isArray(state.errLog)) state.errLog = [];
+    state.errLog.push({t:new Date().toISOString().slice(0,16), q:cur.q, a:cur.a, her:$("ans").value});
+    if(state.errLog.length>200) state.errLog = state.errLog.slice(-200);
+  }
   $("res").innerHTML = (ok
     ? `<span class="ok">✓ ${note}<b>${esc(cur.a)}</b></span>`
     : `<span class="bad">✗ Правильно: <b>${esc(cur.a)}</b></span>`)
